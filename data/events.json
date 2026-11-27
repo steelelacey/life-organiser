@@ -1,0 +1,103 @@
+{
+ "updated": "2026-11-27T12:45+10:00",
+ "window": [
+  "2026-11-20",
+  "2027-03-27"
+ ],
+ "calendars": [
+  "Steele + Ksenia",
+  "Personal"
+ ],
+ "events": [
+  {
+   "id": "c9cbb3a6c9c02527",
+   "calendar": "Steele + Ksenia",
+   "title": "Becca's Birthday Party",
+   "date": "2026-11-22",
+   "time": "10:00",
+   "endTime": "11:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "0353314d5085ba2b",
+   "calendar": "Personal",
+   "title": "Aston TA Job Fit Challenge",
+   "date": "2026-11-25",
+   "time": "14:00",
+   "endTime": "16:00",
+   "location": "Aston Advantage Office, 10/88 Boundary Street, South Brisbane",
+   "notes": "Arrive by 1:45 PM"
+  },
+  {
+   "id": "be75b1ba3921f0de",
+   "calendar": "Steele + Ksenia",
+   "title": "Liza + Kolya dd",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "endTime": "22:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "e014fc158de81a09",
+   "calendar": "Personal",
+   "title": "Family Feast",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "endTime": "20:00",
+   "location": "Uncle Trent's & Aunty Tash's house",
+   "notes": "Family Feast"
+  },
+  {
+   "id": "ceb627e2f0062384",
+   "calendar": "Personal",
+   "title": "Allen Family Christmas",
+   "date": "2026-12-25",
+   "time": "",
+   "endTime": "",
+   "location": "",
+   "notes": "Christmas Day"
+  },
+  {
+   "id": "012d6f7bb8242a5a",
+   "calendar": "Personal",
+   "title": "Brisbane Heat Big Bash",
+   "date": "2027-01-01",
+   "time": "18:15",
+   "endTime": "21:15",
+   "location": "",
+   "notes": "Cricket game"
+  },
+  {
+   "id": "a4190d581230bea4",
+   "calendar": "Personal",
+   "title": "Brisbane Heat Big Bash",
+   "date": "2027-01-17",
+   "time": "18:15",
+   "endTime": "21:15",
+   "location": "",
+   "notes": "Cricket game"
+  },
+  {
+   "id": "ffb9c52b73dcb8c5",
+   "calendar": "Personal",
+   "title": "Pookie’s Birthday",
+   "date": "2027-01-25",
+   "time": "",
+   "endTime": "",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "336bb92db13a57e3",
+   "calendar": "Personal",
+   "title": "Picnic Palooza",
+   "date": "2027-02-14",
+   "time": "15:00",
+   "endTime": "18:00",
+   "location": "Broadwater Park",
+   "notes": "Family picnic"
+  }
+ ]
+}
