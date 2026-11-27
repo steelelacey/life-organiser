@@ -1,6 +1,6 @@
 # life-organiser — notes for Claude
 
-Steele's personal life organiser. `apps/` holds the source of the Jarvis, Money Dashboard and Workout Coach claude.ai artifacts (see `apps/CLAUDE.md`). The TimeTree sync below was merged in from the old `timetree-sync` repo.
+Steele's personal life organiser. `apps/` holds the source of the Jarvis, Money Dashboard and Workout Coach claude.ai artifacts (see `apps/CLAUDE.md`). The TimeTree sync below was moved here from the old `timetree-sync` repo (which keeps its earlier history).
 
 One-way sync: **TimeTree → Jarvis dashboard** (Steele's claude.ai artifact). Never write back to TimeTree.
 
