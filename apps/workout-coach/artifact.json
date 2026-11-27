@@ -1,0 +1,47 @@
+{
+  "title": "Workout Coach",
+  "url": "https://claude.ai/artifact/FkXfNWCbZsEzQj5bDtmK8N",
+  "capabilities": {
+    "db": {
+      "rules": [
+        {
+          "path": "",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "logs",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "data/users/{self}",
+          "read": "interact",
+          "write": "interact"
+        },
+        {
+          "path": "profiles",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "profiles/{self}",
+          "read": "interact",
+          "write": "interact"
+        },
+        {
+          "path": "workouts",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "workouts/{self}",
+          "read": "interact",
+          "write": "interact"
+        }
+      ]
+    },
+    "user": {}
+  },
+  "contract": "0.2.96"
+}

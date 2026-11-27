@@ -1,0 +1,42 @@
+{
+  "title": "JARVIS — Life HQ",
+  "url": "https://claude.ai/artifact/Sqayw7VoZAmh56JN7xxDtx",
+  "capabilities": {
+    "db": {
+      "rules": [
+        {
+          "path": "",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "profiles",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "profiles/{self}",
+          "read": "interact",
+          "write": "interact"
+        },
+        {
+          "path": "cw",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "cw/{self}",
+          "read": "interact",
+          "write": "interact"
+        }
+      ]
+    },
+    "dictation": {},
+    "sample": {
+      "images": true
+    },
+    "tts": {},
+    "user": {}
+  },
+  "contract": "0.2.98"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Back on Track – Money Dashboard",
+  "url": "https://claude.ai/artifact/KZkF49DA3zcdzGqHNSCMkT",
+  "capabilities": {
+    "db": {
+      "rules": [
+        {
+          "path": "",
+          "read": "owner",
+          "write": "owner"
+        },
+        {
+          "path": "data/users/{self}",
+          "read": "interact",
+          "write": "interact"
+        }
+      ]
+    },
+    "user": {}
+  },
+  "contract": "0.2.98"
+}
