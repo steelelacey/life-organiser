@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:42+10:00",
+ "updated": "2026-11-29T17:35+10:00",
  "window": [
   "2026-11-22",
   "2027-03-29"
@@ -9,16 +9,6 @@
   "Personal"
  ],
  "events": [
-  {
-   "id": "c9cbb3a6c9c02527",
-   "calendar": "Steele + Ksenia",
-   "title": "Becca's Birthday Party",
-   "date": "2026-11-22",
-   "time": "10:00",
-   "endTime": "11:00",
-   "location": "",
-   "notes": ""
-  },
   {
    "id": "0353314d5085ba2b",
    "calendar": "Personal",
