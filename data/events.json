@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-02T12:46+10:00",
+ "updated": "2026-12-03T12:28+10:00",
  "window": [
-  "2026-11-25",
-  "2027-04-01"
+  "2026-11-26",
+  "2027-04-02"
  ],
  "calendars": [
   "Steele + Ksenia",
   "Personal"
  ],
  "events": [
-  {
-   "id": "0353314d5085ba2b",
-   "calendar": "Personal",
-   "title": "Aston TA Job Fit Challenge",
-   "date": "2026-11-25",
-   "time": "14:00",
-   "endTime": "16:00",
-   "location": "Aston Advantage Office, 10/88 Boundary Street, South Brisbane",
-   "notes": "Arrive by 1:45 PM"
-  },
   {
    "id": "be75b1ba3921f0de",
    "calendar": "Steele + Ksenia",
