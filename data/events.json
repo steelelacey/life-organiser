@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-04T14:25+10:00",
+ "updated": "2026-12-05T00:56+10:00",
  "window": [
-  "2026-11-27",
-  "2027-04-03"
+  "2026-11-28",
+  "2027-04-04"
  ],
  "calendars": [
   "Steele + Ksenia",
   "Personal"
  ],
  "events": [
-  {
-   "id": "be75b1ba3921f0de",
-   "calendar": "Steele + Ksenia",
-   "title": "Liza + Kolya dd",
-   "date": "2026-11-27",
-   "time": "21:00",
-   "endTime": "22:00",
-   "location": "",
-   "notes": ""
-  },
   {
    "id": "e014fc158de81a09",
    "calendar": "Personal",
