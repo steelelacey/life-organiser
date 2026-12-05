@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:33+10:00",
+ "updated": "2026-12-05T17:54+10:00",
  "window": [
   "2026-11-28",
   "2027-04-04"
@@ -30,6 +30,26 @@
    "notes": "Christmas Day"
   },
   {
+   "id": "a9168b596543b6f5",
+   "calendar": "Steele + Ksenia",
+   "title": "Allens Christmas Celebration",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "endTime": "11:00",
+   "location": "Trav & Sanjas",
+   "notes": "Christmas Celebration"
+  },
+  {
+   "id": "3ba5ad65f27c6ec4",
+   "calendar": "Steele + Ksenia",
+   "title": "Family Christmas High Tea",
+   "date": "2026-12-26",
+   "time": "10:00",
+   "endTime": "11:00",
+   "location": "",
+   "notes": "High Tea"
+  },
+  {
    "id": "012d6f7bb8242a5a",
    "calendar": "Personal",
    "title": "Brisbane Heat Big Bash",
@@ -38,6 +58,36 @@
    "endTime": "21:15",
    "location": "",
    "notes": "Cricket game"
+  },
+  {
+   "id": "9a6cd28f715a1486",
+   "calendar": "Steele + Ksenia",
+   "title": "Podiatry 2pm Steele",
+   "date": "2027-01-02",
+   "time": "14:00",
+   "endTime": "15:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "c1418ebe7ae2b9de",
+   "calendar": "Steele + Ksenia",
+   "title": "Bronty Birthday Breakfast",
+   "date": "2027-01-17",
+   "time": "09:30",
+   "endTime": "10:30",
+   "location": "",
+   "notes": "Birthday Breakfast"
+  },
+  {
+   "id": "d3df597d9b5c5e3e",
+   "calendar": "Steele + Ksenia",
+   "title": "Brisbane Heat Cricket",
+   "date": "2027-01-17",
+   "time": "18:15",
+   "endTime": "19:15",
+   "location": "",
+   "notes": "Cricket Match"
   },
   {
    "id": "a4190d581230bea4",
@@ -50,12 +100,32 @@
    "notes": "Cricket game"
   },
   {
+   "id": "f2c941cebb5b3c8b",
+   "calendar": "Steele + Ksenia",
+   "title": "Ksenia Birthday Breakfast",
+   "date": "2027-01-23",
+   "time": "09:30",
+   "endTime": "10:30",
+   "location": "",
+   "notes": "Birthday Breakfast"
+  },
+  {
    "id": "ffb9c52b73dcb8c5",
    "calendar": "Personal",
    "title": "Pookie’s Birthday",
    "date": "2027-01-25",
    "time": "",
    "endTime": "",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "b0f8a0608b465d42",
+   "calendar": "Steele + Ksenia",
+   "title": "BL3SS",
+   "date": "2027-02-12",
+   "time": "16:00",
+   "endTime": "17:00",
    "location": "",
    "notes": ""
   },
