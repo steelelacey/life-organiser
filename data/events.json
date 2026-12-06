@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:04+10:00",
+ "updated": "2026-12-06T10:10+10:00",
  "window": [
   "2026-11-29",
   "2027-04-05"
@@ -66,6 +66,16 @@
    "date": "2027-01-02",
    "time": "14:00",
    "endTime": "15:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "8fdcb7e5da4c3158",
+   "calendar": "Steele + Ksenia",
+   "title": "Joey - Kaleb: Off the farm",
+   "date": "2027-01-09",
+   "time": "08:00",
+   "endTime": "10:00",
    "location": "",
    "notes": ""
   },
