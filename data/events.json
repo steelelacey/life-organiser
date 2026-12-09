@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:37+10:00",
+ "updated": "2026-12-09T15:51+10:00",
  "window": [
   "2026-12-02",
   "2027-04-08"
@@ -18,6 +18,16 @@
    "endTime": "20:00",
    "location": "Uncle Trent's & Aunty Tash's house",
    "notes": "Family Feast"
+  },
+  {
+   "id": "59ea61e09c441ab3",
+   "calendar": "Steele + Ksenia",
+   "title": "Leave for Steele",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "endTime": "11:00",
+   "location": "",
+   "notes": ""
   },
   {
    "id": "ceb627e2f0062384",
@@ -48,6 +58,16 @@
    "endTime": "11:00",
    "location": "",
    "notes": "High Tea"
+  },
+  {
+   "id": "5584ed80a5cfe1c9",
+   "calendar": "Steele + Ksenia",
+   "title": "Leave for Steele",
+   "date": "2026-12-31",
+   "time": "10:00",
+   "endTime": "11:00",
+   "location": "",
+   "notes": ""
   },
   {
    "id": "012d6f7bb8242a5a",
