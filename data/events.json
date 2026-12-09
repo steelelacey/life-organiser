@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T15:51+10:00",
+ "updated": "2026-12-10T07:11+10:00",
  "window": [
-  "2026-12-02",
-  "2027-04-08"
+  "2026-12-03",
+  "2027-04-09"
  ],
  "calendars": [
   "Steele + Ksenia",
@@ -18,6 +18,16 @@
    "endTime": "20:00",
    "location": "Uncle Trent's & Aunty Tash's house",
    "notes": "Family Feast"
+  },
+  {
+   "id": "ac0a7fcc61e2f7a7",
+   "calendar": "Steele + Ksenia",
+   "title": "girls night 🥂",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "endTime": "19:00",
+   "location": "",
+   "notes": ""
   },
   {
    "id": "59ea61e09c441ab3",
