@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:11+10:00",
+ "updated": "2026-12-10T19:43+10:00",
  "window": [
   "2026-12-03",
   "2027-04-09"
@@ -36,6 +36,16 @@
    "date": "2026-12-23",
    "time": "10:00",
    "endTime": "11:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "f76946e870239479",
+   "calendar": "Steele + Ksenia",
+   "title": "Ksenia Leave",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "endTime": "17:00",
    "location": "",
    "notes": ""
   },
@@ -156,6 +166,16 @@
    "date": "2027-01-25",
    "time": "",
    "endTime": "",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "6f4600e894d6a7ce",
+   "calendar": "Steele + Ksenia",
+   "title": "Ksenia Leave",
+   "date": "2027-01-25",
+   "time": "16:00",
+   "endTime": "17:00",
    "location": "",
    "notes": ""
   },
