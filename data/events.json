@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-13T15:59+10:00",
+ "updated": "2026-12-14T07:46+10:00",
  "window": [
-  "2026-12-06",
-  "2027-04-12"
+  "2026-12-07",
+  "2027-04-13"
  ],
  "calendars": [
   "Steele + Ksenia",
   "Personal"
  ],
  "events": [
-  {
-   "id": "e014fc158de81a09",
-   "calendar": "Personal",
-   "title": "Family Feast",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "endTime": "20:00",
-   "location": "Uncle Trent's & Aunty Tash's house",
-   "notes": "Family Feast"
-  },
   {
    "id": "ac0a7fcc61e2f7a7",
    "calendar": "Steele + Ksenia",
