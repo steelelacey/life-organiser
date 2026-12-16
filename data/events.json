@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T22:02+10:00",
+ "updated": "2026-12-16T15:59+10:00",
  "window": [
-  "2026-12-08",
-  "2027-04-14"
+  "2026-12-09",
+  "2027-04-15"
  ],
  "calendars": [
   "Steele + Ksenia",
@@ -26,6 +26,26 @@
    "date": "2026-12-12",
    "time": "20:00",
    "endTime": "21:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "8febe2331e1b9204",
+   "calendar": "Personal",
+   "title": "Uncle Trento’s Birthday",
+   "date": "2026-12-13",
+   "time": "",
+   "endTime": "",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "f356b5bb1e434060",
+   "calendar": "Personal",
+   "title": "Tyrone’s Birthday",
+   "date": "2026-12-16",
+   "time": "",
+   "endTime": "",
    "location": "",
    "notes": ""
   },
