@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-20T22:26+10:00",
+ "updated": "2026-12-21T05:22+10:00",
  "window": [
-  "2026-12-13",
-  "2027-04-19"
+  "2026-12-14",
+  "2027-04-20"
  ],
  "calendars": [
   "Steele + Ksenia",
   "Personal"
  ],
  "events": [
-  {
-   "id": "8febe2331e1b9204",
-   "calendar": "Personal",
-   "title": "Uncle Trento’s Birthday",
-   "date": "2026-12-13",
-   "time": "",
-   "endTime": "",
-   "location": "",
-   "notes": ""
-  },
   {
    "id": "f356b5bb1e434060",
    "calendar": "Personal",
