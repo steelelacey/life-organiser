@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:03+10:00",
+ "updated": "2026-12-24T11:30+10:00",
  "window": [
   "2026-12-17",
   "2027-04-23"
@@ -100,22 +100,22 @@
    "notes": "Cricket game"
   },
   {
-   "id": "9a6cd28f715a1486",
-   "calendar": "Steele + Ksenia",
-   "title": "Podiatry 2pm Steele",
-   "date": "2027-01-02",
-   "time": "14:00",
-   "endTime": "15:00",
-   "location": "",
-   "notes": ""
-  },
-  {
    "id": "8fdcb7e5da4c3158",
    "calendar": "Steele + Ksenia",
    "title": "Joey - Kaleb: Off the farm",
    "date": "2027-01-09",
    "time": "08:00",
    "endTime": "10:00",
+   "location": "",
+   "notes": ""
+  },
+  {
+   "id": "89b7a62a2857885a",
+   "calendar": "Steele + Ksenia",
+   "title": "Podiatry 1:30pm Steele",
+   "date": "2027-01-16",
+   "time": "13:30",
+   "endTime": "14:30",
    "location": "",
    "notes": ""
   },
