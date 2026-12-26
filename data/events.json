@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-26T20:09+10:00",
+ "updated": "2026-12-27T03:42+10:00",
  "window": [
-  "2026-12-19",
-  "2027-04-25"
+  "2026-12-20",
+  "2027-04-26"
  ],
  "calendars": [
   "Steele + Ksenia",
   "Personal"
  ],
  "events": [
-  {
-   "id": "9b20732426595339",
-   "calendar": "Steele + Ksenia",
-   "title": "Will - Scarlets BF birthday",
-   "date": "2026-12-19",
-   "time": "",
-   "endTime": "",
-   "location": "",
-   "notes": ""
-  },
   {
    "id": "9d925f6798a6028e",
    "calendar": "Steele + Ksenia",
