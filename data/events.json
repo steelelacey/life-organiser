@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-29T17:15+10:00",
+ "updated": "2026-12-30T03:19+10:00",
  "window": [
-  "2026-12-22",
-  "2027-04-28"
+  "2026-12-23",
+  "2027-04-29"
  ],
  "calendars": [
   "Steele + Ksenia",
   "Personal"
  ],
  "events": [
-  {
-   "id": "9d925f6798a6028e",
-   "calendar": "Steele + Ksenia",
-   "title": "3:45 dental appointment",
-   "date": "2026-12-22",
-   "time": "",
-   "endTime": "",
-   "location": "",
-   "notes": ""
-  },
   {
    "id": "59ea61e09c441ab3",
    "calendar": "Steele + Ksenia",
