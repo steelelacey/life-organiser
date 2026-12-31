@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T16:33+10:00",
+ "updated": "2027-01-01T03:16+10:00",
  "window": [
-  "2026-12-24",
-  "2027-04-30"
+  "2026-12-25",
+  "2027-05-01"
  ],
  "calendars": [
   "Steele + Ksenia",
@@ -16,16 +16,6 @@
    "date": "2026-12-23",
    "time": "10:00",
    "endTime": "11:00",
-   "location": "",
-   "notes": ""
-  },
-  {
-   "id": "f76946e870239479",
-   "calendar": "Steele + Ksenia",
-   "title": "Ksenia Leave",
-   "date": "2026-12-23",
-   "time": "16:00",
-   "endTime": "17:00",
    "location": "",
    "notes": ""
   },
